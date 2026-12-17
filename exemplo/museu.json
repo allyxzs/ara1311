@@ -1,0 +1,15 @@
+{
+  "budgetMinutes": 120,
+  "interest": "art",
+  "stepFreeOnly": true,
+  "rooms": [
+    {"name": "Atrium of Maps", "theme": "history", "minutes": 15, "appeal": 82, "stepFree": true, "highlight": "A floor mosaic charts every coastline the museum's founders ever sailed."},
+    {"name": "Maritime Gallery", "theme": "sea", "minutes": 25, "appeal": 90, "stepFree": true, "highlight": "The lighthouse lens still turns once an hour, exactly as it did in 1911."},
+    {"name": "Print Workshop", "theme": "art", "minutes": 20, "appeal": 88, "stepFree": true, "highlight": "A working press prints a fresh poster for whoever turns the crank."},
+    {"name": "Clock Tower Stairs", "theme": "engineering", "minutes": 15, "appeal": 95, "stepFree": false, "highlight": "Ninety-two steps climb past the gears that ring the harbour bell."},
+    {"name": "Portrait Rooms", "theme": "art", "minutes": 30, "appeal": 92, "stepFree": true, "highlight": "Three centuries of faces watch you back; the last room is all mirrors."},
+    {"name": "Natural Curiosities", "theme": "nature", "minutes": 25, "appeal": 76, "stepFree": true, "highlight": "A two-headed calf, a meteorite, and a drawer of impossible shells."},
+    {"name": "Ceramic Court", "theme": "craft", "minutes": 15, "appeal": 68, "stepFree": true, "highlight": "Tiles from forty kilns tile the walls in one continuous blue wave."},
+    {"name": "Archive Vault", "theme": "history", "minutes": 20, "appeal": 60, "stepFree": true, "highlight": "Letters, tickets and ship manifests sleep in cedar drawers."}
+  ]
+}
